@@ -1,0 +1,113 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: #222;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  transition: background-color 0.7s ease, color 0.7s ease;
+}
+
+body.dark-mode {
+  background-color: #222; 
+  color: #fff; 
+}
+
+header {
+  background: lightblue;
+  padding: 20px;
+  position: relative;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+#themebutton {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  padding: 8px 15px;
+}
+
+.dark-mode header {
+  background: lightblue;
+}
+
+.dark-mode #outer {
+  border-color: lightblue;
+}
+
+.dark-mode #inner {
+  background-color: #222;
+
+}
+
+.dark-mode .container {
+  border: 2px solid rgb(255, 255, 255);
+}
+
+label {
+  display: block;   
+  font-weight: bold;
+  text-align: left;
+}
+
+
+.container {
+  border: 2px solid black;
+  width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.container h2 {
+  margin-top: 0;
+  font-size: 25px;
+}
+
+input {
+  display: block;
+  margin: 10px auto;
+  padding: 8px;
+  width: 90%;
+}
+
+.formbuttons {
+  margin-top: 15px;
+}
+
+#message {
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.success {
+  color: green;
+}
+
+.error {
+  color: red;
+}
+
+#outer {
+  border: 2px solid lightblue;
+  padding: 20px;
+  width: 400px;
+  margin: 20px auto;
+  text-align: center;
+}
+
+#inner {
+  border: 2px solid rgb(37, 147, 184);
+  padding: 15px;
+  margin: 15px auto;
+  width: 250px;
+  background-color: #f9fff9;
+  text-align: center;
+}
+
+
+
